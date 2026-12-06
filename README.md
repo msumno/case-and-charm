@@ -47,6 +47,7 @@ We will use Google Analytics and Airtable to evaluate website engagement and cus
 Currently in development as part of our CIS-385 final project.
 
 ## Website
-[https://thunderous-dusk-15a0bb.netlify.app/#/](https://6b1225b66ec7c6d61b5c9e04--thunderous-dusk-15a0bb.netlify.app/index.html#/shop/cases)
+[[https://thunderous-dusk-15a0bb.netlify.app/#/](https://6b1225b66ec7c6d61b5c9e04--thunderous-dusk-15a0bb.netlify.app/index.html#/shop/cases)]
+
 
 
